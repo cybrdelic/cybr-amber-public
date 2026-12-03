@@ -1,22 +1,53 @@
 # CYBR AMBER
-Optics and geometry studies for amber. The repo contains scene inputs, analysis, and recorded Aether evidence; it is not a new renderer or a fork of Aether.
 
-## Solid amber mechanisms
-![Solid amber Geneva cut from actual CAD, lit with the eclipse setup](media/CYBR-GEO-Amber-Geneva-Eclipse-Aether.jpg)
+Optical studies of fossil resin on real geometry: solid CAD parts, a fly trapped inside amber, and a backlit sigil. Includes Aether-ready scenes and the render evidence.
 
-- [Geneva: cool edge](media/CYBR-GEO-Amber-Geneva-Cool-Edge-Aether.jpg) · [Vise: cool edge](media/CYBR-GEO-Amber-Vise-Cool-Edge-Aether.jpg) · [Vise: eclipse](media/CYBR-GEO-Amber-Vise-Eclipse-Aether.jpg)
-- Nine original CAD parts per scene are amber solids. There is no enclosing amber shell or replacement geometry. The grounded and floorless seamless scenes share the same original solid buffers. Clearance and contact needed for physical operation are outside the render checks.
-- [Scene inputs and reproduction notes](fixtures/cad/README.txt) · [Exact lighting, camera and exposure manifest](fixtures/cad/relight-manifest.json)
+<p align="center">
+  <a href="media/amber-render-comparison.mp4"><img src="media/readme-hero.gif" alt="Amber render comparison reel" width="100%" /></a><br />
+  <sub><b>Amber in Aether</b> &middot; Comparison reel cut from actual renders &middot; <a href="media/amber-render-comparison.mp4">Watch full clip (MP4)</a></sub>
+</p>
 
-## Fossil and sigil
-- [Fossil wing comparison, opaque cards vs. thin sheets vs. closed veined geometry](media/Fossil-Wings-Native-Three-Way.jpg). The latest tested closed-wing candidate restored part of the left wing's contrast but not the right wing. The images in the board are rendered evidence, not a conformity claim.
-- [Earlier editable fossil geometry and recipe](fixtures/fossil/README.md). This archived geometry is not the latest closed-wing input; the latter's sources and stage are retained in the separate local overnight checkpoint. The fossil is inferred, not a scan or species identification.
-- [Amber sigil hero render](media/CYBR-ELEMENTS-Sigil-02-Amber-Hero.png). The supplied still is a visual reference, not proof of the later relief experiment or its optics.
+## Gallery
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="media/CYBR-GEO-Amber-Geneva-Eclipse-Aether.jpg"><img src="media/CYBR-GEO-Amber-Geneva-Eclipse-Aether.jpg" alt="Geneva · Eclipse" width="300" /></a><br />
+      <b>Geneva · Eclipse</b><br />
+      <sub>Light catches the edges and passes through nine solid CAD parts.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="media/CYBR-GEO-Amber-Vise-Cool-Edge-Aether.jpg"><img src="media/CYBR-GEO-Amber-Vise-Cool-Edge-Aether.jpg" alt="Machinist vise · Cool Edge" width="300" /></a><br />
+      <b>Machinist vise · Cool Edge</b><br />
+      <sub>The cast-amber vise retains the original CAD geometry.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="media/CYBR-ELEMENTS-Sigil-02-Amber-Hero.png"><img src="media/CYBR-ELEMENTS-Sigil-02-Amber-Hero.png" alt="Sigil · Hero study" width="300" /></a><br />
+      <b>Sigil · Hero study</b><br />
+      <sub>A separate amber silhouette and studio lighting study.</sub>
+    </td>
+  </tr>
+</table>
 
-## Video
-[Watch the comparison reel](media/amber-render-comparison.mp4). This is a montage of real render evidence, not a simulation or a recorded moving camera.
+## Highlights
 
-The four CAD scene files and all referenced buffers are included. To regenerate the HDR recipe rather than use the included verified HDRs, the archived `build_relight.py` also needs the original `CYBR-GEO-Solid-Amber-Aether-Scene-Kit.zip` and `Amber-Cinematic-Inputs.zip`; neither duplicate input archive is bundled.
+- **Solid casts, not shells.** The Geneva and vise each use nine original CAD solids. Grounded and floorless scenes share the exact mesh buffers.
+- **Two lighting rigs.** Recover the cool edge and eclipse looks from the [camera, light and exposure manifest](fixtures/cad/relight-manifest.json).
+- **See the inclusion tests.** [Compare opaque, thin and closed veined fly wings](media/Fossil-Wings-Native-Three-Way.jpg). The closed-wing trial recovered some contrast on the left, not the right.
 
-## Verification
-`python3 tools/check_fixtures.py` checks local glTF buffers and buffer views against their declared bounds and verifies linked media hashes. This requires no external assets or GPU. Re-rendering is separate: use an Aether build supporting authored HDR and adjacent dielectric media. Generic viewers may ignore the CYBR interface metadata. No calibration of a manufactured material is claimed.
+## Quick start
+
+```sh
+python3 tools/check_fixtures.py
+```
+
+The check validates glTF buffers and media without a GPU. For rendering, see the [scene inputs and Aether flags](fixtures/cad/README.txt). Use a build that supports authored HDR and adjacent dielectric media.
+
+## Project layout
+
+- [`fixtures/cad/`](fixtures/cad/) — Geneva, vise, studio HDRs and shot manifest.
+- [`fixtures/fossil/`](fixtures/fossil/) — the earlier editable fly and pendant geometry.
+- [`media/`](media/) — the original stills and MP4 reel.
+
+## Material provenance
+
+The fixtures keep the authored absorption settings for each scene. The amber IOR is 1.54, in line with [GIA’s reference](https://my.gia.edu/amber); these are not specimen-calibrated absorption profiles. The fly is modeled, not scanned. The sigil image does not prove the later relief experiment, and the reel is a montage, not a moving-camera render.
