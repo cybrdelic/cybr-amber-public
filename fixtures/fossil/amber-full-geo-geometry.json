@@ -1,0 +1,1236 @@
+{
+  "source_sha256": "465ca040148c1435155eba0d5e417e5a6a602d6a0a08b3e9c85aee48c545649e",
+  "shell": {
+    "method": "CYBR GEO Mesh seam weld validation and sculpt: smoothly warped broad asymmetric crown, shoulder and skirt with shallow flow striae; continuous original tessellation",
+    "initial": {
+      "vertices": 16258,
+      "faces": 32512,
+      "components": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "degenerate_faces": 0,
+      "self_intersections_checked": false
+    },
+    "final": {
+      "vertices": 16258,
+      "faces": 32512,
+      "components": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "degenerate_faces": 0,
+      "self_intersections_checked": false
+    },
+    "radial_inscribed_radius_in_original_anisotropic_space": 1.0661306143652587,
+    "max_vertex_displacement": 0.0803365399195525
+  },
+  "bubbles": [
+    {
+      "id": 1,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.024696207019756476,
+      "boundingRadius": 0.02877146775413114,
+      "axisRatiosAuthored": [
+        1.0442668290244792,
+        0.8520510061303804,
+        1.1097631051878332
+      ],
+      "shellGapConservative": 0.23540634089736645,
+      "flySurfaceGapConservative": 0.061228532245868855,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 2,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.011822585668287247,
+      "boundingRadius": 0.013670708643762271,
+      "axisRatiosAuthored": [
+        0.8791619516471629,
+        0.9368023314499326,
+        1.0748931975284668
+      ],
+      "shellGapConservative": 0.1325289734717859,
+      "flySurfaceGapConservative": 0.07632929135623773,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 3,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01771775728382443,
+      "boundingRadius": 0.020424768564060204,
+      "axisRatiosAuthored": [
+        0.9191734575765406,
+        1.0604451797853294,
+        1.007964900523441
+      ],
+      "shellGapConservative": 0.06397298443653329,
+      "flySurfaceGapConservative": 0.0695752314359398,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 4,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.025094947463666313,
+      "boundingRadius": 0.030558083408918652,
+      "axisRatiosAuthored": [
+        0.9542529361967359,
+        0.9043557281921452,
+        1.1807855285792022
+      ],
+      "shellGapConservative": 0.25990390001221253,
+      "flySurfaceGapConservative": 0.05944191659108135,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 5,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.005863081616052941,
+      "boundingRadius": 0.007502723214780017,
+      "axisRatiosAuthored": [
+        1.0748531760301745,
+        1.080715686395122,
+        1.1721013156547153
+      ],
+      "shellGapConservative": 0.14666494479972714,
+      "flySurfaceGapConservative": 0.08249727678521998,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 6,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.013866592755260806,
+      "boundingRadius": 0.017766791604873433,
+      "axisRatiosAuthored": [
+        1.1740240696078177,
+        1.0160261016220802,
+        1.125570679409494
+      ],
+      "shellGapConservative": 0.1276758249625266,
+      "flySurfaceGapConservative": 0.07223320839512656,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 7,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.010283274850811734,
+      "boundingRadius": 0.012436416318240662,
+      "axisRatiosAuthored": [
+        0.9903670925736316,
+        0.8536857666070161,
+        1.1124307512799934
+      ],
+      "shellGapConservative": 0.0944277016535876,
+      "flySurfaceGapConservative": 0.07756358368175933,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 8,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.022601652782467466,
+      "boundingRadius": 0.0257861794068227,
+      "axisRatiosAuthored": [
+        1.0657746014087928,
+        0.8967583316527535,
+        0.932082550771142
+      ],
+      "shellGapConservative": 0.07833623149250407,
+      "flySurfaceGapConservative": 0.06421382059317729,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 9,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.0072514859579961306,
+      "boundingRadius": 0.00861716455917306,
+      "axisRatiosAuthored": [
+        1.0677450240957662,
+        0.8249070786873777,
+        1.0993231222784465
+      ],
+      "shellGapConservative": 0.08789321996681947,
+      "flySurfaceGapConservative": 0.08138283544082693,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 10,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.012983302239529402,
+      "boundingRadius": 0.016205016149269984,
+      "axisRatiosAuthored": [
+        1.1412110752207256,
+        1.0083023929742667,
+        1.1419473459775153
+      ],
+      "shellGapConservative": 0.0671832989152495,
+      "flySurfaceGapConservative": 0.07379498385073001,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 11,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.023659380636558036,
+      "boundingRadius": 0.026291848405693628,
+      "axisRatiosAuthored": [
+        1.065005959455705,
+        0.8834121638777553,
+        0.9466025212480744
+      ],
+      "shellGapConservative": 0.2676695758759755,
+      "flySurfaceGapConservative": 0.06370815159430637,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 12,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.008727406297356537,
+      "boundingRadius": 0.01052823140045453,
+      "axisRatiosAuthored": [
+        1.1191528014744603,
+        1.0014263357137263,
+        1.086897750054708
+      ],
+      "shellGapConservative": 0.23339586061248732,
+      "flySurfaceGapConservative": 0.07947176859954547,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 13,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.014780839699208185,
+      "boundingRadius": 0.01678738479252503,
+      "axisRatiosAuthored": [
+        1.0715191797776566,
+        0.9150233802947915,
+        0.949471401898633
+      ],
+      "shellGapConservative": 0.15211147627525248,
+      "flySurfaceGapConservative": 0.07321261520747496,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 14,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.005947796966996795,
+      "boundingRadius": 0.0073072721620514435,
+      "axisRatiosAuthored": [
+        1.1677536886983153,
+        0.904967662440094,
+        0.9852349281718162
+      ],
+      "shellGapConservative": 0.22374629007585564,
+      "flySurfaceGapConservative": 0.08269272783794855,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 15,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.019186132383637002,
+      "boundingRadius": 0.023061051269065165,
+      "axisRatiosAuthored": [
+        0.9224930224694711,
+        1.1223361169743122,
+        0.9631126802935415
+      ],
+      "shellGapConservative": 0.19392966408945306,
+      "flySurfaceGapConservative": 0.06693894873093484,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 16,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.015833795605194143,
+      "boundingRadius": 0.016428596676373593,
+      "axisRatiosAuthored": [
+        0.8645792637073584,
+        0.9739686884866807,
+        0.8779785746378849
+      ],
+      "shellGapConservative": 0.16070739543221796,
+      "flySurfaceGapConservative": 0.07357140332362641,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 17,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.020339860499331033,
+      "boundingRadius": 0.025286810412376026,
+      "axisRatiosAuthored": [
+        1.1887966487071147,
+        0.8732988415382423,
+        0.8524394149065648
+      ],
+      "shellGapConservative": 0.24227222671245485,
+      "flySurfaceGapConservative": 0.06471318958762397,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 18,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.0217735105373498,
+      "boundingRadius": 0.024487526095817665,
+      "axisRatiosAuthored": [
+        1.086540648460511,
+        1.0640108271152877,
+        1.0224263680288677
+      ],
+      "shellGapConservative": 0.1275301129736664,
+      "flySurfaceGapConservative": 0.06551247390418233,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 19,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.024808526490981444,
+      "boundingRadius": 0.027115577924863746,
+      "axisRatiosAuthored": [
+        0.9892078934274147,
+        1.0256148291846234,
+        0.8583349859556908
+      ],
+      "shellGapConservative": 0.1889568535693707,
+      "flySurfaceGapConservative": 0.06288442207513625,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 20,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.010120958089828876,
+      "boundingRadius": 0.01144624944192967,
+      "axisRatiosAuthored": [
+        1.0793495643532118,
+        0.9897202052380373,
+        0.9491297825415308
+      ],
+      "shellGapConservative": 0.12300106201574558,
+      "flySurfaceGapConservative": 0.07855375055807033,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 21,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.0035546482605892465,
+      "boundingRadius": 0.004119246536894108,
+      "axisRatiosAuthored": [
+        1.0346210492026324,
+        1.0833014602515552,
+        0.847831678538018
+      ],
+      "shellGapConservative": 0.1026423256102098,
+      "flySurfaceGapConservative": 0.08588075346310589,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 22,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.015148214847533537,
+      "boundingRadius": 0.018804876443235297,
+      "axisRatiosAuthored": [
+        1.1252543611652823,
+        1.017964709418566,
+        0.9077534278790483
+      ],
+      "shellGapConservative": 0.07242728187346505,
+      "flySurfaceGapConservative": 0.0711951235567647,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 23,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.014063772554486277,
+      "boundingRadius": 0.018570261796628032,
+      "axisRatiosAuthored": [
+        1.187447045542696,
+        1.054336961908662,
+        1.133225221669096
+      ],
+      "shellGapConservative": 0.2308296026422304,
+      "flySurfaceGapConservative": 0.07142973820337196,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 24,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.010063236983053215,
+      "boundingRadius": 0.011109579846552932,
+      "axisRatiosAuthored": [
+        0.9462886918164344,
+        0.8601580864597878,
+        1.008260037560446
+      ],
+      "shellGapConservative": 0.07421566475635859,
+      "flySurfaceGapConservative": 0.07889042015344706,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 25,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.004175032757572969,
+      "boundingRadius": 0.005046626775230885,
+      "axisRatiosAuthored": [
+        0.9397715448905937,
+        0.8936087264049342,
+        1.095691792683012
+      ],
+      "shellGapConservative": 0.11436017857924885,
+      "flySurfaceGapConservative": 0.08495337322476912,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 26,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.011038705337655368,
+      "boundingRadius": 0.014530895364264832,
+      "axisRatiosAuthored": [
+        1.1682323371330123,
+        1.1894582833292244,
+        1.0593201073610325
+      ],
+      "shellGapConservative": 0.11562931693882106,
+      "flySurfaceGapConservative": 0.07546910463573517,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 27,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.022213763540378142,
+      "boundingRadius": 0.026422693238396112,
+      "axisRatiosAuthored": [
+        0.9230257761946495,
+        0.9269492834969008,
+        1.1656178205624743
+      ],
+      "shellGapConservative": 0.1139235773341973,
+      "flySurfaceGapConservative": 0.06357730676160389,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 28,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.0063804949130380345,
+      "boundingRadius": 0.007400566811270434,
+      "axisRatiosAuthored": [
+        1.0534018200204018,
+        0.9825218219255982,
+        1.0371712742107844
+      ],
+      "shellGapConservative": 0.20557059497699337,
+      "flySurfaceGapConservative": 0.08259943318872956,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 29,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.008216986321059471,
+      "boundingRadius": 0.01080647339027069,
+      "axisRatiosAuthored": [
+        0.9621676622790722,
+        1.1794863265053261,
+        1.1365027658762954
+      ],
+      "shellGapConservative": 0.33832946571637257,
+      "flySurfaceGapConservative": 0.07919352660972931,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 30,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.015093763164286525,
+      "boundingRadius": 0.019279721942577616,
+      "axisRatiosAuthored": [
+        1.1705728154681792,
+        0.875084298499063,
+        1.029986816609191
+      ],
+      "shellGapConservative": 0.27294872562624334,
+      "flySurfaceGapConservative": 0.07072027805742238,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 31,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.007100344876107139,
+      "boundingRadius": 0.009004452345859698,
+      "axisRatiosAuthored": [
+        1.1870612677429746,
+        0.9491668251596533,
+        0.8363419152292385
+      ],
+      "shellGapConservative": 0.11214581783762653,
+      "flySurfaceGapConservative": 0.0809955476541403,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 32,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.009906091253239315,
+      "boundingRadius": 0.011156119196632385,
+      "axisRatiosAuthored": [
+        0.9229195715760672,
+        1.0384813327296523,
+        0.9498686997781882
+      ],
+      "shellGapConservative": 0.28042721217349476,
+      "flySurfaceGapConservative": 0.07884388080336761,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 33,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.004358474157010107,
+      "boundingRadius": 0.004213576735431515,
+      "axisRatiosAuthored": [
+        0.9228244606641403,
+        0.8332974432908592,
+        0.8363087327273464
+      ],
+      "shellGapConservative": 0.18865115918670275,
+      "flySurfaceGapConservative": 0.08578642326456848,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 34,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.011400525749235986,
+      "boundingRadius": 0.0113939425015776,
+      "axisRatiosAuthored": [
+        0.8941498227535245,
+        0.8228948011455227,
+        0.9752769759368862
+      ],
+      "shellGapConservative": 0.15007855139487658,
+      "flySurfaceGapConservative": 0.0786060574984224,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 35,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.007757025312762536,
+      "boundingRadius": 0.008496745707946275,
+      "axisRatiosAuthored": [
+        0.8811142647149269,
+        0.8591130382494431,
+        1.1264094460238443
+      ],
+      "shellGapConservative": 0.095356512887329,
+      "flySurfaceGapConservative": 0.08150325429205373,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 36,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.015466067111905334,
+      "boundingRadius": 0.016731166235183823,
+      "axisRatiosAuthored": [
+        0.8551711846926653,
+        0.8502149470255458,
+        1.1430845935632477
+      ],
+      "shellGapConservative": 0.1048135762416242,
+      "flySurfaceGapConservative": 0.07326883376481617,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 37,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.018699452645409773,
+      "boundingRadius": 0.019405284942772962,
+      "axisRatiosAuthored": [
+        0.8888594694990808,
+        1.0073932613839063,
+        0.895086142771185
+      ],
+      "shellGapConservative": 0.2788951295972964,
+      "flySurfaceGapConservative": 0.07059471505722703,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 38,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.013273254193919184,
+      "boundingRadius": 0.016171133367490004,
+      "axisRatiosAuthored": [
+        1.0949484075735756,
+        0.8852443786488016,
+        0.962963604752498
+      ],
+      "shellGapConservative": 0.1138560391344322,
+      "flySurfaceGapConservative": 0.07382886663251,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 39,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.007238388061531107,
+      "boundingRadius": 0.0077403350424338135,
+      "axisRatiosAuthored": [
+        0.9716261245381679,
+        0.8952431475279837,
+        0.8824889035214908
+      ],
+      "shellGapConservative": 0.18289851915940503,
+      "flySurfaceGapConservative": 0.08225966495756619,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 40,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.011219997037144302,
+      "boundingRadius": 0.014494475678844829,
+      "axisRatiosAuthored": [
+        1.0726049811601395,
+        1.1687945832762912,
+        1.1282296133045622
+      ],
+      "shellGapConservative": 0.16131762358761909,
+      "flySurfaceGapConservative": 0.07550552432115516,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 41,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01188157809781468,
+      "boundingRadius": 0.01414933820904335,
+      "axisRatiosAuthored": [
+        0.8486890136563209,
+        1.144937912466672,
+        0.8968394645382594
+      ],
+      "shellGapConservative": 0.08745175097747443,
+      "flySurfaceGapConservative": 0.07585066179095665,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 42,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.006361380979954328,
+      "boundingRadius": 0.008151610388684276,
+      "axisRatiosAuthored": [
+        1.1553847271320312,
+        1.0574666308822005,
+        1.1416726283028624
+      ],
+      "shellGapConservative": 0.09052544806198831,
+      "flySurfaceGapConservative": 0.08184838961131571,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 43,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.022504311551243425,
+      "boundingRadius": 0.027837839968293556,
+      "axisRatiosAuthored": [
+        0.9831496797319905,
+        1.0587395830777857,
+        1.1151746231834998
+      ],
+      "shellGapConservative": 0.1854867581029698,
+      "flySurfaceGapConservative": 0.06216216003170644,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 44,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.021156346827626783,
+      "boundingRadius": 0.024940396165931234,
+      "axisRatiosAuthored": [
+        1.0369472508169115,
+        0.889057214383278,
+        1.068106642749684
+      ],
+      "shellGapConservative": 0.11728708941343464,
+      "flySurfaceGapConservative": 0.06505960383406877,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 45,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.018618724610806676,
+      "boundingRadius": 0.02150171565471779,
+      "axisRatiosAuthored": [
+        1.0022036156209568,
+        1.005580744528022,
+        1.0484880037941757
+      ],
+      "shellGapConservative": 0.08060788569137575,
+      "flySurfaceGapConservative": 0.06849828434528221,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 46,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.004980414063216468,
+      "boundingRadius": 0.006388412325550804,
+      "axisRatiosAuthored": [
+        0.8307728101760732,
+        0.8258172955266511,
+        1.146442204909218
+      ],
+      "shellGapConservative": 0.2645465876336081,
+      "flySurfaceGapConservative": 0.08361158767444919,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 47,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.024906987323162915,
+      "boundingRadius": 0.028818966302356322,
+      "axisRatiosAuthored": [
+        1.0362530181946055,
+        0.9253896978259615,
+        0.9752066102896355
+      ],
+      "shellGapConservative": 0.13309543299794258,
+      "flySurfaceGapConservative": 0.061181033697643675,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 48,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.023734319441722055,
+      "boundingRadius": 0.029044972407974594,
+      "axisRatiosAuthored": [
+        0.9962962123230329,
+        1.004393796091031,
+        1.1058228871093707
+      ],
+      "shellGapConservative": 0.1641553198402922,
+      "flySurfaceGapConservative": 0.0609550275920254,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 49,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01721948517549061,
+      "boundingRadius": 0.021809416791546514,
+      "axisRatiosAuthored": [
+        1.019565376632818,
+        0.8330011137549872,
+        1.1390609252236574
+      ],
+      "shellGapConservative": 0.2298639596706335,
+      "flySurfaceGapConservative": 0.06819058320845348,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 50,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01031190562270889,
+      "boundingRadius": 0.011578136448378963,
+      "axisRatiosAuthored": [
+        0.9492265863329583,
+        0.8223965123858483,
+        1.017906565910613
+      ],
+      "shellGapConservative": 0.16910000542816778,
+      "flySurfaceGapConservative": 0.07842186355162103,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 51,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.017589453109875905,
+      "boundingRadius": 0.021663613938082475,
+      "axisRatiosAuthored": [
+        1.136450870288841,
+        0.8338848249128792,
+        0.9485001877587638
+      ],
+      "shellGapConservative": 0.12859624149916776,
+      "flySurfaceGapConservative": 0.06833638606191753,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 52,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01622078424710829,
+      "boundingRadius": 0.018552638106514262,
+      "axisRatiosAuthored": [
+        1.0483561683862597,
+        0.9926040436529688,
+        1.0361726834256972
+      ],
+      "shellGapConservative": 0.08670834958116906,
+      "flySurfaceGapConservative": 0.07144736189348573,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 53,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01890236759124085,
+      "boundingRadius": 0.022686279194350515,
+      "axisRatiosAuthored": [
+        1.179518935402705,
+        0.9507095080861505,
+        0.9787920974692487
+      ],
+      "shellGapConservative": 0.3602409800337224,
+      "flySurfaceGapConservative": 0.06731372080564949,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 54,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.009923359874633036,
+      "boundingRadius": 0.011181557703560389,
+      "axisRatiosAuthored": [
+        0.9048974610137336,
+        0.9826617470882079,
+        1.0921705557278054
+      ],
+      "shellGapConservative": 0.29377673094517603,
+      "flySurfaceGapConservative": 0.07881844229643961,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 55,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.02019347687999222,
+      "boundingRadius": 0.024722809902816553,
+      "axisRatiosAuthored": [
+        0.9466840913494278,
+        1.186455886019423,
+        1.0624548626210002
+      ],
+      "shellGapConservative": 0.12457282571738632,
+      "flySurfaceGapConservative": 0.06527719009718344,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 56,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.013157820245893856,
+      "boundingRadius": 0.016023735292254322,
+      "axisRatiosAuthored": [
+        1.0241488270779606,
+        1.1771302513174806,
+        1.0693852335822642
+      ],
+      "shellGapConservative": 0.1816405954508421,
+      "flySurfaceGapConservative": 0.07397626470774568,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 57,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.014573572086579667,
+      "boundingRadius": 0.016269099594970086,
+      "axisRatiosAuthored": [
+        1.093243381848406,
+        0.9463134780238984,
+        0.8697055998913417
+      ],
+      "shellGapConservative": 0.12411659101728773,
+      "flySurfaceGapConservative": 0.07373090040502991,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 58,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.010598404577236566,
+      "boundingRadius": 0.012011903468421462,
+      "axisRatiosAuthored": [
+        0.834918740456045,
+        0.8704840375614357,
+        1.0444756792172725
+      ],
+      "shellGapConservative": 0.1512049840758482,
+      "flySurfaceGapConservative": 0.07798809653157854,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 59,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.011442502832433341,
+      "boundingRadius": 0.014496379135455548,
+      "axisRatiosAuthored": [
+        0.9639392875825462,
+        1.153770412592284,
+        1.119387708392368
+      ],
+      "shellGapConservative": 0.143221929406896,
+      "flySurfaceGapConservative": 0.07550362086454444,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 60,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.006248044432910311,
+      "boundingRadius": 0.007629503404028636,
+      "axisRatiosAuthored": [
+        1.092611231371821,
+        1.0966807493587472,
+        1.1076797858353742
+      ],
+      "shellGapConservative": 0.20901961190925666,
+      "flySurfaceGapConservative": 0.08237049659597136,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 61,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.016711283513849078,
+      "boundingRadius": 0.02062494983028859,
+      "axisRatiosAuthored": [
+        1.0158118405939562,
+        1.0418917741783,
+        1.1275467370593253
+      ],
+      "shellGapConservative": 0.3204977651928591,
+      "flySurfaceGapConservative": 0.0693750501697114,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 62,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.004316783875898056,
+      "boundingRadius": 0.004954437964781205,
+      "axisRatiosAuthored": [
+        0.8654960584145134,
+        1.0506749434320248,
+        0.8210308865100974
+      ],
+      "shellGapConservative": 0.09056494778864496,
+      "flySurfaceGapConservative": 0.08504556203521879,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 63,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.009679796410738056,
+      "boundingRadius": 0.010362450609352883,
+      "axisRatiosAuthored": [
+        0.8321463710451664,
+        0.9834196731512233,
+        0.8330973206291271
+      ],
+      "shellGapConservative": 0.09355876552137103,
+      "flySurfaceGapConservative": 0.07963754939064711,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 64,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.020331092537348907,
+      "boundingRadius": 0.024150163374584983,
+      "axisRatiosAuthored": [
+        0.8714181923702267,
+        1.0838896952163029,
+        0.9245585350471128
+      ],
+      "shellGapConservative": 0.09486175179060785,
+      "flySurfaceGapConservative": 0.06584983662541502,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 65,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.015772837375006475,
+      "boundingRadius": 0.018686945477481755,
+      "axisRatiosAuthored": [
+        0.9902892209231835,
+        1.0257494955066242,
+        1.0747410097234238
+      ],
+      "shellGapConservative": 0.3449403243063378,
+      "flySurfaceGapConservative": 0.07131305452251824,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 66,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.017062459928914687,
+      "boundingRadius": 0.021438024951292798,
+      "axisRatiosAuthored": [
+        0.9572620001664016,
+        1.1433869711066986,
+        0.8526946730471341
+      ],
+      "shellGapConservative": 0.07410156370777313,
+      "flySurfaceGapConservative": 0.0685619750487072,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 67,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01875057873318464,
+      "boundingRadius": 0.024638063917996195,
+      "axisRatiosAuthored": [
+        1.1892060671999602,
+        1.169193150169956,
+        0.9275668450647905
+      ],
+      "shellGapConservative": 0.08299460687574414,
+      "flySurfaceGapConservative": 0.0653619360820038,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 68,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.006260268099429316,
+      "boundingRadius": 0.006164287274832567,
+      "axisRatiosAuthored": [
+        0.891800097127981,
+        0.8694008707411542,
+        0.8795274743285558
+      ],
+      "shellGapConservative": 0.2118409024188864,
+      "flySurfaceGapConservative": 0.08383571272516743,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 69,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.011567304707735964,
+      "boundingRadius": 0.01327310072992883,
+      "axisRatiosAuthored": [
+        1.0849470701878938,
+        0.9285393639822092,
+        0.8982136430194431
+      ],
+      "shellGapConservative": 0.07384922148736188,
+      "flySurfaceGapConservative": 0.07672689927007116,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 70,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.011825642365191742,
+      "boundingRadius": 0.013704019618729546,
+      "axisRatiosAuthored": [
+        1.0777494450584,
+        0.823494644593242,
+        1.0850525646610711
+      ],
+      "shellGapConservative": 0.3666575256787482,
+      "flySurfaceGapConservative": 0.07629598038127045,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 71,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01310596409464486,
+      "boundingRadius": 0.015988763190708705,
+      "axisRatiosAuthored": [
+        1.1560229326814186,
+        1.0647813734370435,
+        0.9516919647202806
+      ],
+      "shellGapConservative": 0.2028033713833455,
+      "flySurfaceGapConservative": 0.0740112368092913,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 72,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01238048951819455,
+      "boundingRadius": 0.012785354234588014,
+      "axisRatiosAuthored": [
+        0.9586094803709444,
+        0.9936812110803117,
+        0.9382206168161045
+      ],
+      "shellGapConservative": 0.10574134707282365,
+      "flySurfaceGapConservative": 0.07721464576541198,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 73,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.025413185332232083,
+      "boundingRadius": 0.030022124601698667,
+      "axisRatiosAuthored": [
+        1.0728120975942161,
+        1.1162246215238165,
+        1.0269818451731596
+      ],
+      "shellGapConservative": 0.18661240625199432,
+      "flySurfaceGapConservative": 0.05997787539830133,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 74,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.0031831561346865934,
+      "boundingRadius": 0.0031193786471973178,
+      "axisRatiosAuthored": [
+        0.8541409388671664,
+        0.8297335009669373,
+        0.9227250298645563
+      ],
+      "shellGapConservative": 0.25168357876221675,
+      "flySurfaceGapConservative": 0.08688062135280268,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 75,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.003059709128175196,
+      "boundingRadius": 0.003758295453290731,
+      "axisRatiosAuthored": [
+        1.0791617643057607,
+        1.1485060524772779,
+        0.9735011130866768
+      ],
+      "shellGapConservative": 0.2961158594800685,
+      "flySurfaceGapConservative": 0.08624170454670926,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 76,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.016155492461027127,
+      "boundingRadius": 0.0188380971490687,
+      "axisRatiosAuthored": [
+        1.1253028902929751,
+        0.9912878502942807,
+        0.9804288876032756
+      ],
+      "shellGapConservative": 0.2841983211014104,
+      "flySurfaceGapConservative": 0.0711619028509313,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 77,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.016277789646028416,
+      "boundingRadius": 0.019638603530923626,
+      "axisRatiosAuthored": [
+        0.9549656387964318,
+        1.1112775191597313,
+        1.1351042424021394
+      ],
+      "shellGapConservative": 0.15191462123939586,
+      "flySurfaceGapConservative": 0.07036139646907637,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 78,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.02120680200274498,
+      "boundingRadius": 0.022817499490757096,
+      "axisRatiosAuthored": [
+        0.8325062306395717,
+        1.0099722249103678,
+        0.9587991981161487
+      ],
+      "shellGapConservative": 0.2967034202858599,
+      "flySurfaceGapConservative": 0.0671825005092429,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 79,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.02422275018524119,
+      "boundingRadius": 0.028331818414071654,
+      "axisRatiosAuthored": [
+        1.1320185345184786,
+        0.9259990861531121,
+        0.8295056657411601
+      ],
+      "shellGapConservative": 0.10067690330062637,
+      "flySurfaceGapConservative": 0.06166818158592834,
+      "winding_preserved": true,
+      "faces": 480
+    },
+    {
+      "id": 80,
+      "method": "CYBR GEO sculpt authored non-spherical correlated anisotropy and smooth gas-meniscus harmonics",
+      "baselineRadius": 0.01684373274784088,
+      "boundingRadius": 0.018524885365067117,
+      "axisRatiosAuthored": [
+        0.9046044911166754,
+        0.9819016527662611,
+        1.0811903372545018
+      ],
+      "shellGapConservative": 0.2309227881357657,
+      "flySurfaceGapConservative": 0.07147511463493288,
+      "winding_preserved": true,
+      "faces": 480
+    }
+  ],
+  "conservative_min_bubble_pair_clearance": 0.025559229262465306,
+  "unchanged_materials": 12,
+  "unchanged_nodes": 94,
+  "fly_thickness_and_parts": "amber-fly-geo-geometry.json"
+}

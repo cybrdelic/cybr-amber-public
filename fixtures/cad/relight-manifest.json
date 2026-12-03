@@ -1,0 +1,315 @@
+{
+  "sourceA": {
+    "note": "Exact source HDR recipe and raw HDR from prior 02-cool-edge amber photograph, rerotated analytically to current camera frame. Original formula reproduced source HDR byte for byte before rebasing.",
+    "sha256": "169065e86cce4b9c185e1f807bbee96119807643e9ec5a5d9db58510316b279f",
+    "calibrationFrameMatched": true,
+    "sourceOriginalCamera": [
+      2.53,
+      0.36,
+      4.4
+    ],
+    "sourceOriginalTarget": [
+      0,
+      0.025,
+      0
+    ],
+    "sourceOriginalVFOV": 33.0,
+    "exposure": 0.75,
+    "exposureSource": "Retained Aether reference log: environment yaw zero and gain 1, sole HDR lighting, scene exposure scale 0.75."
+  },
+  "sourceB": {
+    "note": "Exact recovered eclipse source HDR formula. Reproduced the retained original bytes by SHA-256 before rebasing the panel axes to current camera.",
+    "sha256": "9ce03c11bee8e7e1d06530360f5ee44344ecf2cf9f84f10a78daf30c6c02449b",
+    "calibrationFrameMatched": true,
+    "exposure": 0.65,
+    "profile": {
+      "cam": [
+        1.95,
+        0.26,
+        4.75
+      ],
+      "target": [
+        0,
+        0.025,
+        0
+      ],
+      "fov": 34.0,
+      "base": [
+        0.0011,
+        0.0013,
+        0.002
+      ],
+      "lights": [
+        [
+          "amber crescent",
+          [
+            0.9,
+            -0.15,
+            -1
+          ],
+          [
+            23,
+            14,
+            5
+          ],
+          [
+            7.2,
+            10
+          ]
+        ],
+        [
+          "cool rim",
+          [
+            -1,
+            0.18,
+            -0.46
+          ],
+          [
+            1.4,
+            4.5,
+            9.4
+          ],
+          [
+            6,
+            21
+          ]
+        ],
+        [
+          "pin of warmth",
+          [
+            0.82,
+            0.94,
+            0.12
+          ],
+          [
+            0.77,
+            0.4,
+            0.22
+          ],
+          [
+            8,
+            4
+          ]
+        ]
+      ]
+    }
+  },
+  "shots": {
+    "geneva-A-cool-edge": {
+      "scene": "geneva-solid-seamless.gltf",
+      "cadParts": 9,
+      "triangles": 18476,
+      "sceneBufferSHA256": "794fa04b34eba6c55eeecfdbdaa416896effe5a5295f60a48fe3bcce219878be",
+      "sourceSceneSHA256": "f7f4bb98ebd8f002f0f9412b7e0c79591920c7aca8501deae39bfa0e290e087c",
+      "hdrSHA256": "e1deabcf62374f6e2ec0e4aeb6b25073c828a88f3923fd4c5832a4fd58cc3303",
+      "hdr": "geneva-A-cool-edge.hdr",
+      "camera": [
+        1.16,
+        2.02,
+        2.72
+      ],
+      "target": [
+        0.0,
+        0.12,
+        0.01
+      ],
+      "focal": 51.689029645834445,
+      "flags": [
+        "--headless",
+        "--reference",
+        "--neutral-gltf",
+        "--scene-exposure-scale",
+        "0.75",
+        "--gltf",
+        "geneva-solid-seamless.gltf",
+        "--authored-hdr",
+        "geneva-A-cool-edge.hdr",
+        "--width",
+        "720",
+        "--height",
+        "450",
+        "--cam-pos",
+        "1.16,2.02,2.72",
+        "--cam-target",
+        "0.0,0.12,0.01",
+        "--focal",
+        "51.689029645834445",
+        "--samples",
+        "1024",
+        "--render-frame",
+        "geneva-A-cool-edge.png"
+      ],
+      "verifiedPilot": {
+        "renderer": "native Aether Reference, Vulkan, RTX4060 Laptop",
+        "width": 720,
+        "height": 450,
+        "spp": 1024,
+        "loadedPrimitives": 9,
+        "loadedAdjacentMediaInterfaces": 9,
+        "context": "Physical stage floor absent from all scene node and mesh tables; original CAD/material bytes retained."
+      }
+    },
+    "geneva-B-eclipse": {
+      "scene": "geneva-solid-seamless.gltf",
+      "cadParts": 9,
+      "triangles": 18476,
+      "sceneBufferSHA256": "794fa04b34eba6c55eeecfdbdaa416896effe5a5295f60a48fe3bcce219878be",
+      "sourceSceneSHA256": "f7f4bb98ebd8f002f0f9412b7e0c79591920c7aca8501deae39bfa0e290e087c",
+      "hdrSHA256": "4d5e56dac2ba3f473a378bdc59d05a596f4dd589e5c8dc6a2c46952831e5c5e3",
+      "hdr": "geneva-B-eclipse.hdr",
+      "camera": [
+        1.16,
+        2.02,
+        2.72
+      ],
+      "target": [
+        0.0,
+        0.12,
+        0.01
+      ],
+      "focal": 51.689029645834445,
+      "flags": [
+        "--headless",
+        "--reference",
+        "--neutral-gltf",
+        "--scene-exposure-scale",
+        "0.65",
+        "--gltf",
+        "geneva-solid-seamless.gltf",
+        "--authored-hdr",
+        "geneva-B-eclipse.hdr",
+        "--width",
+        "720",
+        "--height",
+        "450",
+        "--cam-pos",
+        "1.16,2.02,2.72",
+        "--cam-target",
+        "0.0,0.12,0.01",
+        "--focal",
+        "51.689029645834445",
+        "--samples",
+        "1024",
+        "--render-frame",
+        "geneva-B-eclipse.png"
+      ],
+      "verifiedPilot": {
+        "renderer": "native Aether Reference, Vulkan, RTX4060 Laptop",
+        "width": 720,
+        "height": 450,
+        "spp": 1024,
+        "loadedPrimitives": 9,
+        "loadedAdjacentMediaInterfaces": 9,
+        "context": "Physical stage floor absent from all scene node and mesh tables; original CAD/material bytes retained."
+      }
+    },
+    "vise-A-cool-edge": {
+      "scene": "vise-solid-seamless.gltf",
+      "cadParts": 9,
+      "triangles": 163754,
+      "sceneBufferSHA256": "0c33eb9ea815205e977ec46f819e0e6489ca85544d16505a4f0756a0bb0a889e",
+      "sourceSceneSHA256": "acc6a0f620186c7358874d2d3f65e0621aa6bce3842ecb9d4eca02dd9bad98b4",
+      "hdrSHA256": "d70faebae343aa0eb8828049161ce7763788190a243f290da353f7308910b442",
+      "hdr": "vise-A-cool-edge.hdr",
+      "camera": [
+        1.03,
+        1.11,
+        1.93
+      ],
+      "target": [
+        0,
+        0.19,
+        0
+      ],
+      "focal": 59.9153800975275,
+      "flags": [
+        "--headless",
+        "--reference",
+        "--neutral-gltf",
+        "--scene-exposure-scale",
+        "0.75",
+        "--gltf",
+        "vise-solid-seamless.gltf",
+        "--authored-hdr",
+        "vise-A-cool-edge.hdr",
+        "--width",
+        "720",
+        "--height",
+        "450",
+        "--cam-pos",
+        "1.03,1.11,1.93",
+        "--cam-target",
+        "0,0.19,0",
+        "--focal",
+        "59.9153800975275",
+        "--samples",
+        "1024",
+        "--render-frame",
+        "vise-A-cool-edge.png"
+      ],
+      "verifiedPilot": {
+        "renderer": "native Aether Reference, Vulkan, RTX4060 Laptop",
+        "width": 720,
+        "height": 450,
+        "spp": 1024,
+        "loadedPrimitives": 9,
+        "loadedAdjacentMediaInterfaces": 9,
+        "context": "Physical stage floor absent from all scene node and mesh tables; original CAD/material bytes retained."
+      }
+    },
+    "vise-B-eclipse": {
+      "scene": "vise-solid-seamless.gltf",
+      "cadParts": 9,
+      "triangles": 163754,
+      "sceneBufferSHA256": "0c33eb9ea815205e977ec46f819e0e6489ca85544d16505a4f0756a0bb0a889e",
+      "sourceSceneSHA256": "acc6a0f620186c7358874d2d3f65e0621aa6bce3842ecb9d4eca02dd9bad98b4",
+      "hdrSHA256": "9d9e2720a6a08985a16d0ab2627a1f13fb8886978e4253fe0f0bfaf4d25aada3",
+      "hdr": "vise-B-eclipse.hdr",
+      "camera": [
+        1.03,
+        1.11,
+        1.93
+      ],
+      "target": [
+        0,
+        0.19,
+        0
+      ],
+      "focal": 59.9153800975275,
+      "flags": [
+        "--headless",
+        "--reference",
+        "--neutral-gltf",
+        "--scene-exposure-scale",
+        "0.65",
+        "--gltf",
+        "vise-solid-seamless.gltf",
+        "--authored-hdr",
+        "vise-B-eclipse.hdr",
+        "--width",
+        "720",
+        "--height",
+        "450",
+        "--cam-pos",
+        "1.03,1.11,1.93",
+        "--cam-target",
+        "0,0.19,0",
+        "--focal",
+        "59.9153800975275",
+        "--samples",
+        "1024",
+        "--render-frame",
+        "vise-B-eclipse.png"
+      ],
+      "verifiedPilot": {
+        "renderer": "native Aether Reference, Vulkan, RTX4060 Laptop",
+        "width": 720,
+        "height": 450,
+        "spp": 1024,
+        "loadedPrimitives": 9,
+        "loadedAdjacentMediaInterfaces": 9,
+        "context": "Physical stage floor absent from all scene node and mesh tables; original CAD/material bytes retained."
+      }
+    }
+  }
+}

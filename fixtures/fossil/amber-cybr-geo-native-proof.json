@@ -1,0 +1,39 @@
+{
+  "native_head_detail": "CYBR GEO Solid.cylinder, Solid.subtract, Solid.rotate, Solid.move, Solid.mesh compiled CadQuery/OCP/OpenCascade. Annuli at antennal socket edges; no biological fluid modeling.",
+  "compiled_parts": [
+    {
+      "volume": 1.3629485568333954e-06,
+      "topology": {
+        "vertices": 696,
+        "faces": 1392,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "nonmanifold_vertices": 0,
+        "degenerate_faces": 0,
+        "self_intersections_checked": false
+      }
+    },
+    {
+      "volume": 1.3629485568333937e-06,
+      "topology": {
+        "vertices": 696,
+        "faces": 1392,
+        "components": 1,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_errors": 0,
+        "nonmanifold_vertices": 0,
+        "degenerate_faces": 0,
+        "self_intersections_checked": false
+      }
+    }
+  ],
+  "radial_orientation_faces": {
+    "mesh_count": 81,
+    "reversed_tessellated_faces": 0,
+    "original_polarity_handled": true
+  },
+  "sha256": "c62aca6e895c50d0e0a500015fa4acf5cc01be1cd6b16258ac585badbc13b0a7"
+}
